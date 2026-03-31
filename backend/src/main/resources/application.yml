@@ -1,0 +1,34 @@
+server:
+  port: 3001
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/parking?useUnicode=true&characterEncoding=utf-8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  # Redis 如果你没装，我帮你注释掉，项目不会报错
+  redis:
+    host: localhost
+    port: 6379
+    password:
+    database: 0
+
+mybatis-plus:
+  mapper-locations: classpath:mapper/**/*.xml
+  type-aliases-package: com.parking.entity
+  configuration:
+    map-underscore-to-camel-case: true
+
+logging:
+  level:
+    com.parking: info
+
+springfox:
+  documentation:
+    enabled: false
+
+jwt:
+  secret: your-secret-key
+  expire: 7200

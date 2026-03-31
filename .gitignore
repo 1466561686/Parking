@@ -1,0 +1,31 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# Maven
+backend/target/
+backend/apache-maven-3.8.8/
+backend/openjdk-8.msi
+backend/openjdk-8.zip
+backend/apache-maven-3.8.8-bin.zip
+*.class
+*.log
+
+# Node/Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.docx
+*.pdf
